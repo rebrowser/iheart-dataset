@@ -17,11 +17,11 @@
   <line x1="58" y1="236" x2="848" y2="236"
            stroke="#e1e4e8" stroke-width="1" stroke-dasharray="4,3" />
   <!-- bars (Added, right axis) -->
-  <rect x="59" y="83" width="28" height="157"
+  <rect x="59" y="84" width="28" height="156"
           rx="1" fill="#22c55eb3" />
   <rect x="89" y="84" width="28" height="156"
           rx="1" fill="#22c55eb3" />
-  <rect x="119" y="81" width="28" height="159"
+  <rect x="119" y="82" width="28" height="158"
           rx="1" fill="#22c55eb3" />
   <rect x="149" y="186" width="28" height="54"
           rx="1" fill="#22c55eb3" />
@@ -31,7 +31,7 @@
           rx="1" fill="#22c55eb3" />
   <rect x="239" y="80" width="28" height="160"
           rx="1" fill="#22c55eb3" />
-  <rect x="269" y="75" width="28" height="165"
+  <rect x="269" y="76" width="28" height="164"
           rx="1" fill="#22c55eb3" />
   <rect x="299" y="78" width="28" height="162"
           rx="1" fill="#22c55eb3" />
@@ -63,21 +63,21 @@
           rx="1" fill="#22c55eb3" />
   <rect x="719" y="76" width="28" height="164"
           rx="1" fill="#22c55eb3" />
-  <rect x="749" y="78" width="28" height="162"
+  <rect x="749" y="79" width="28" height="161"
           rx="1" fill="#22c55eb3" />
   <rect x="779" y="73" width="28" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="809" y="217" width="28" height="23"
+  <rect x="809" y="155" width="28" height="85"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,232 133,224 163,221 193,216 223,208 253,200 283,192 313,184 343,175 373,167 403,159 433,151 463,142 493,134 523,126 553,118 583,109 613,101 643,93 673,84 703,76 733,68 763,60 793,51 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,232 133,224 163,222 193,217 223,209 253,201 283,193 313,184 343,176 373,169 403,160 433,152 463,144 493,136 523,128 553,120 583,111 613,103 643,95 673,87 703,79 733,71 763,63 793,54 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >338M</text>
+           >339M</text>
   <text x="52" y="149" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >287M</text>
+           >288M</text>
   <text x="52" y="240" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
            >237M</text>
