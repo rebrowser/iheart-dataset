@@ -171,7 +171,7 @@
     "name": "rds",
     "type": "string",
     "description": "RDS (Radio Data System) hex code for FM broadcast",
-    "fillRate": 41,
+    "fillRate": 42,
     "premium": false
   },
   {
@@ -213,7 +213,7 @@
     "name": "socialFacebook",
     "type": "string",
     "description": "Facebook page handle",
-    "fillRate": 33,
+    "fillRate": 32,
     "premium": false
   },
   {
