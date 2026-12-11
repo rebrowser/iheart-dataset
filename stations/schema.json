@@ -59,14 +59,14 @@
     "name": "frequency",
     "type": "string",
     "description": "Broadcast frequency. Null for digital-only stations",
-    "fillRate": 89,
+    "fillRate": 90,
     "premium": false
   },
   {
     "name": "format",
     "type": "string",
     "description": "Station format",
-    "fillRate": 30,
+    "fillRate": 29,
     "premium": false
   },
   {
@@ -164,7 +164,7 @@
     "name": "fccFacilityId",
     "type": "string",
     "description": "FCC facility ID for licensed broadcast stations",
-    "fillRate": 54,
+    "fillRate": 55,
     "premium": false
   },
   {
@@ -185,7 +185,7 @@
     "name": "hlsStreamUrl",
     "type": "string",
     "description": "Secure HLS stream URL",
-    "fillRate": 36,
+    "fillRate": 35,
     "premium": true
   },
   {
@@ -220,14 +220,14 @@
     "name": "socialTwitter",
     "type": "string",
     "description": "Twitter/X handle",
-    "fillRate": 28,
+    "fillRate": 27,
     "premium": false
   },
   {
     "name": "socialInstagram",
     "type": "string",
     "description": "Instagram handle",
-    "fillRate": 21,
+    "fillRate": 20,
     "premium": false
   },
   {
