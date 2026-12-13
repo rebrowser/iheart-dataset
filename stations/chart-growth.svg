@@ -49,7 +49,7 @@
           rx="1" fill="#22c55eb3" />
   
   
-  <rect x="804" y="231" width="29" height="9"
+  <rect x="804" y="230" width="29" height="10"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
   <polyline points="74,240 105,240 136,239 167,239 198,239 229,238 260,238 291,238 322,238 353,238 384,237 415,237 446,236 477,236 508,236 539,236 570,234 601,234 632,234 663,215 694,179 725,57 756,57 787,57 818,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
