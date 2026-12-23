@@ -1,11 +1,11 @@
 # iHeart Radio Stations & Airplay Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-351.4M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/iheart)
+![Updated](https://img.shields.io/badge/updated-2026--12--23-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-352.8M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/iheart)
 
 Thousands of US and Mexico radio station profiles with audience metrics, streaming URLs, and real-time airplay tracking.
 
 
-The [iHeart dataset](https://rebrowser.net/products/datasets/iheart) on Rebrowser is **free** — but GitHub has file size and storage limits, so this repo contains a limited sample. For the full dataset (351.4M records, updated daily), visit [rebrowser.net/products/datasets/iheart](https://rebrowser.net/products/datasets/iheart).
+The [iHeart dataset](https://rebrowser.net/products/datasets/iheart) on Rebrowser is **free** — but GitHub has file size and storage limits, so this repo contains a limited sample. For the full dataset (352.8M records, updated daily), visit [rebrowser.net/products/datasets/iheart](https://rebrowser.net/products/datasets/iheart).
 
 
 This dataset contains **2** entities, each in its own folder: Radio Stations (`stations`), Station Plays (`station-plays`). See below for a full field breakdown, sample counts, and data distributions for each.
@@ -21,7 +21,7 @@ iHeart radio stations with call letters, frequencies, formats, market data, audi
 
 
 
-> **9,172** total records from 2025-12-28 to 2026-12-13, **8,959** rows in this sample (97.7% of full dataset).
+> **9,172** total records from 2025-12-28 to 2026-12-13, **9,053** rows in this sample (98.7% of full dataset).
 > Exported as a single file, overwritten daily.
 
 ![Data Growth](stations/chart-growth.svg)
@@ -118,16 +118,16 @@ iHeart radio stations with call letters, frequencies, formats, market data, audi
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Christian & Gospel | 1,923 | `█████░░░░░░░░░░░░░░░` 25.0% |
-| Country | 1,061 | `███░░░░░░░░░░░░░░░░░` 13.8% |
-| Public Radio | 982 | `███░░░░░░░░░░░░░░░░░` 12.8% |
-| Oldies | 861 | `██░░░░░░░░░░░░░░░░░░` 11.2% |
-| News & Talk | 689 | `██░░░░░░░░░░░░░░░░░░` 9.0% |
-| Spanish | 560 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| Christian & Gospel | 1,924 | `█████░░░░░░░░░░░░░░░` 25.2% |
+| Country | 1,065 | `███░░░░░░░░░░░░░░░░░` 13.9% |
+| Public Radio | 1,009 | `███░░░░░░░░░░░░░░░░░` 13.2% |
+| Oldies | 708 | `██░░░░░░░░░░░░░░░░░░` 9.3% |
+| News & Talk | 692 | `██░░░░░░░░░░░░░░░░░░` 9.1% |
+| Spanish | 565 | `█░░░░░░░░░░░░░░░░░░░` 7.4% |
+| Top 40 & Pop | 459 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
 | US Partner Digital | 458 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
-| Top 40 & Pop | 436 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
-| Sports | 391 | `█░░░░░░░░░░░░░░░░░░░` 5.1% |
-| Mix | 324 | `█░░░░░░░░░░░░░░░░░░░` 4.2% |
+| Sports | 394 | `█░░░░░░░░░░░░░░░░░░░` 5.2% |
+| Mix | 369 | `█░░░░░░░░░░░░░░░░░░░` 4.8% |
 
 </details>
 
@@ -142,7 +142,7 @@ iHeart radio stations with call letters, frequencies, formats, market data, audi
 | CA | 631 | `███░░░░░░░░░░░░░░░░░` 15.4% |
 | TX | 583 | `███░░░░░░░░░░░░░░░░░` 14.2% |
 | FL | 392 | `██░░░░░░░░░░░░░░░░░░` 9.5% |
-| OH | 352 | `██░░░░░░░░░░░░░░░░░░` 8.6% |
+| OH | 350 | `██░░░░░░░░░░░░░░░░░░` 8.5% |
 | NY | 282 | `█░░░░░░░░░░░░░░░░░░░` 6.9% |
 | TN | 277 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
 | PA | 269 | `█░░░░░░░░░░░░░░░░░░░` 6.5% |
@@ -163,7 +163,7 @@ Real-time track play log for iHeart stations — every song played with artist, 
 
 
 
-> **351,419,851** total records from 2015-08-30 to 2026-12-20, **up to 600,000** rows in this sample (0.17% of full dataset).
+> **352,820,559** total records from 2015-08-30 to 2026-12-20, **up to 600,000** rows in this sample (0.17% of full dataset).
 > Exported as one file per day, up to 10,000 rows each, last 60 days retained.
 
 ![Data Growth](station-plays/chart-growth.svg)
@@ -207,19 +207,19 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"cume","op":"gt","value":0},{"sort":"cume DESC"}]`
 
-[Oldies Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/oldies-radio-stations) — 671 records
+[Oldies Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/oldies-radio-stations) — 686 records
 
 ↳ `[{"field":"primaryGenreName","op":"is","value":"Oldies"},{"sort":"cume DESC"}]`
 
-[News & Talk Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/news-talk-radio-stations) — 673 records
+[News & Talk Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/news-talk-radio-stations) — 682 records
 
 ↳ `[{"field":"primaryGenreName","op":"is","value":"News & Talk"},{"sort":"cume DESC"}]`
 
-[Country Music Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/country-radio-stations) — 1,034 records
+[Country Music Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/country-radio-stations) — 1,042 records
 
 ↳ `[{"field":"primaryGenreName","op":"is","value":"Country"},{"sort":"cume DESC"}]`
 
-[Sports Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/sports-radio-stations) — 384 records
+[Sports Radio Stations](https://rebrowser.net/products/datasets/iheart/stations/views/sports-radio-stations) — 390 records
 
 ↳ `[{"field":"primaryGenreName","op":"is","value":"Sports"},{"sort":"cume DESC"}]`
 
@@ -231,23 +231,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Station Plays
 
 
-[Recent Radio Track Plays](https://rebrowser.net/products/datasets/iheart/station-plays/views/recent-radio-plays) — 341,547,129 records
+[Recent Radio Track Plays](https://rebrowser.net/products/datasets/iheart/station-plays/views/recent-radio-plays) — 342,284,994 records
 
 ↳ `[{"sort":"playedAt DESC"}]`
 
-[Track Plays with Album Metadata](https://rebrowser.net/products/datasets/iheart/station-plays/views/plays-with-album-metadata) — 187,188,577 records
+[Track Plays with Album Metadata](https://rebrowser.net/products/datasets/iheart/station-plays/views/plays-with-album-metadata) — 187,885,527 records
 
 ↳ `[{"field":"album","op":"isNotEmpty"},{"sort":"playedAt DESC"}]`
 
-[Country Radio Airplay Data](https://rebrowser.net/products/datasets/iheart/station-plays/views/country-radio-airplay) — 57,342,069 records
+[Country Radio Airplay Data](https://rebrowser.net/products/datasets/iheart/station-plays/views/country-radio-airplay) — 57,466,603 records
 
 ↳ `[{"field":"stationPrimaryGenreName","op":"is","value":"Country"},{"sort":"playedAt DESC"}]`
 
-[Rock Radio Airplay Data](https://rebrowser.net/products/datasets/iheart/station-plays/views/rock-radio-airplay) — 22,458,089 records
+[Rock Radio Airplay Data](https://rebrowser.net/products/datasets/iheart/station-plays/views/rock-radio-airplay) — 22,501,441 records
 
 ↳ `[{"field":"stationPrimaryGenreName","op":"is","value":"Classic Rock"},{"sort":"playedAt DESC"}]`
 
-[Long-Form Radio Content (5+ Min)](https://rebrowser.net/products/datasets/iheart/station-plays/views/long-form-radio-content) — 18,342,363 records
+[Long-Form Radio Content (5+ Min)](https://rebrowser.net/products/datasets/iheart/station-plays/views/long-form-radio-content) — 18,410,381 records
 
 ↳ `[{"field":"durationSeconds","op":"gt","value":300},{"sort":"playedAt DESC"}]`
 
