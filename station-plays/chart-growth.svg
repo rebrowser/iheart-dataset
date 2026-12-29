@@ -33,7 +33,7 @@
           rx="1" fill="#22c55eb3" />
   <rect x="269" y="84" width="28" height="156"
           rx="1" fill="#22c55eb3" />
-  <rect x="299" y="81" width="28" height="159"
+  <rect x="299" y="80" width="28" height="160"
           rx="1" fill="#22c55eb3" />
   <rect x="329" y="85" width="28" height="155"
           rx="1" fill="#22c55eb3" />
@@ -43,7 +43,7 @@
           rx="1" fill="#22c55eb3" />
   <rect x="419" y="83" width="28" height="157"
           rx="1" fill="#22c55eb3" />
-  <rect x="449" y="85" width="28" height="155"
+  <rect x="449" y="84" width="28" height="156"
           rx="1" fill="#22c55eb3" />
   <rect x="479" y="85" width="28" height="155"
           rx="1" fill="#22c55eb3" />
@@ -67,17 +67,17 @@
           rx="1" fill="#22c55eb3" />
   <rect x="779" y="73" width="28" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="809" y="234" width="28" height="6"
+  <rect x="809" y="176" width="28" height="64"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,232 133,225 163,217 193,209 223,201 253,193 283,186 313,178 343,170 373,162 403,154 433,146 463,138 493,130 523,123 553,115 583,107 613,99 643,91 673,83 703,75 733,67 763,59 793,50 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,232 133,225 163,217 193,209 223,202 253,194 283,186 313,178 343,171 373,163 403,155 433,147 463,140 493,132 523,124 553,117 583,109 613,101 643,94 673,86 703,78 733,70 763,61 793,53 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >356M</text>
+           >357M</text>
   <text x="52" y="149" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >302M</text>
+           >303M</text>
   <text x="52" y="240" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
            >249M</text>
